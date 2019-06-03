@@ -4,11 +4,11 @@
 Watch_Dogs 是一个CS架构, 底层基于Linux /proc文件系统的, 通过Python实现的远程Linux主机及进程的监控系统. 用户可以通过Web页面轻松地完成对于多台远程Linux主机的资源占用监控、进程资源占用监控、进程管理、日志分析及进程资源预警的功能.
 
 ## 快速入门
-1. [安装部署]()
-2. [启动]()
-3. [功能说明]()
-4. [常见问题]()
-5. [Web API]()
+1. [安装部署](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Server/wiki/%E5%AE%89%E8%A3%85%E9%83%A8%E7%BD%B2)
+1. [启动](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Server/wiki/%E5%90%AF%E5%8A%A8)
+1. [功能说明](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Server/wiki/%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E)
+1. [常见问题](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Server/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+1. [Web API](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Server/wiki/Web-API)
 
 ## 目录结构说明
 ```shell
