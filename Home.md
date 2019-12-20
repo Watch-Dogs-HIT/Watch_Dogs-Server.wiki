@@ -86,7 +86,7 @@ Watch_Dogs 是一个CS架构, 底层基于Linux /proc文件系统的, 通过Pyth
 ## 子项目地址
 Watch_Dogs 由多个部分组成, 以下是每个部分的源码地址.
 1. [Watch_Dogs Server](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Server) - 服务端, Web服务与远程客户端管理
-2. [Watch_Dogs Client](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client) - 远程客户端, 实现主机及进程监控 **包括一个有关远离阐述和单独客户端部署的详尽wiki** 
+2. [Watch_Dogs Client](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client) - 远程客户端, 实现主机及进程监控 **包括一个有关监控原理阐述与实现和单独客户端部署的详尽wiki** 
 3. [Watch_Dogs Database](https://github.com/Watch-Dogs-HIT/Database) - 数据库, 数据库设计文档及备份
 4. [Watch_Dogs](https://github.com/Watch-Dogs-HIT/Watch_Dogs) - 核心功能代码及文档
 5. [Watch_Dogs Doc](https://github.com/Watch-Dogs-HIT/Doc) - 相关文档
